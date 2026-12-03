@@ -1,0 +1,12 @@
+{
+  "name": "pawanpoudel",
+  "owner": { "name": "pawanpoudel" },
+  "description": "Pawan's plugins and mods for Claude Code and the Claude apps.",
+  "plugins": [
+    {
+      "name": "winter-cabin",
+      "source": "./plugins/winter-cabin",
+      "description": "Snowy cabin theme with live context, cache and plan-usage signs; a matching status line in the terminal."
+    }
+  ]
+}

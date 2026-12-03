@@ -1,0 +1,8 @@
+{
+  "name": "winter-cabin",
+  "version": "0.3.0",
+  "description": "A winter theme for light and dark mode: a robin on a sign shows context and cache, hanging signs on the right show plan usage. In the terminal, the same readings show in the status line.",
+  "author": { "name": "pawanpoudel" },
+  "keywords": ["theme", "winter", "usage", "status-line"],
+  "types": "./types/index.d.ts"
+}
