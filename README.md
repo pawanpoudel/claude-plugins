@@ -6,7 +6,7 @@ Pawan's plugins and mods for Claude Code and the Claude apps, published as one m
 
 | Plugin | What it does |
 | --- | --- |
-| [`winter-cabin`](plugins/winter-cabin) | A snowy-cabin theme for the desktop and mobile apps, light and dark, with live signs in the scene: a robin shows context fill, a candle counts down the prompt cache, hanging signs show plan usage. In the terminal, which draws no app theme, the same readings show in a winter-colored status line under the prompt. |
+| [`winter-cabin`](plugins/winter-cabin) | A snowy-cabin theme for the desktop and mobile apps, light and dark, with live signs in the scene: a robin shows context fill, a candle counts down the prompt cache, hanging signs show plan usage. In the terminal, which draws no app theme, the same readings show in a winter-colored status line under the prompt, and matching iTerm2 colors come with it. |
 
 ## Install
 

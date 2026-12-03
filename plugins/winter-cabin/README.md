@@ -27,6 +27,15 @@ The terminal draws no app theme, so in a terminal session the same readings go i
 
 `cache` turns amber while the cache is warm and reads `cold` once it expires. If your settings name a `statusLine` command, its output stays, on the row below.
 
+### Winter cabin in iTerm2
+
+`terminal/iterm2/` carries matching terminal colors, the app theme's frosty day and deep-navy night:
+
+- `Winter Cabin.json`: a dynamic profile with day colors in light mode and night colors in dark mode. It inherits fonts and settings from the profile named `Default`. Copy it to `~/Library/Application Support/iTerm2/DynamicProfiles/`, then in iTerm2 **Settings → Profiles** select **Winter Cabin** and choose **Other Actions… → Set as Default**.
+- `Winter Cabin Day.itermcolors` and `Winter Cabin Night.itermcolors`: the same colors as presets, for any profile (**Settings → Profiles → Colors → Color Presets… → Import…**).
+
+Every text color reads at 4.5:1 or better on its background. In Claude Code, `/theme` with an "ANSI colors only" option makes its interface use these colors.
+
 ## Usage readings cost no tokens
 
 Nothing here calls the model. Context fill, the cache countdown and the 5-hour and weekly limits come from figures Claude Code already has from its own replies. Enterprise spend comes from the desktop app's own read-only usage lookup, asked at the start of a session, after a reply (at most every 3 minutes) and every 10 minutes. The cache countdown is an estimate, timed from the last request.
@@ -56,3 +65,4 @@ The repository is private, so installing needs a git credential on that machine 
 - `hooks/board.ts`: turns the readings into the signs' words.
 - `hooks/make-colors.js`: the design system's color builder, copied as is.
 - `hooks/winter-cabin.test.tsx`: tests, run with `claude plugin test .`
+- `terminal/iterm2/`: matching iTerm2 colors, a dynamic profile and two presets.
