@@ -22,12 +22,19 @@ export type ExtraUsage = { spent: string; limit: string; currency: string; perce
 /** The plan figures the app reports that the engine's own reading lacks. */
 export type PlanReading = { extra: ExtraUsage | null }
 
+/** What a session last showed, kept in the store so a restart starts from it. */
+export type SessionMemo = { cache: CacheMark | null; context: number | null; seenAt: number }
+
 declare module 'claude-code' {
   interface PluginState {
     'winter-cabin': {
       board: Shaped<Board>
       cache: Shaped<CacheMark | null>
       plan: Shaped<PlanReading | null>
+      /** Last context fill this session showed, for a restart before its first reply. */
+      context: Shaped<number | null>
+      /** Set once every try at the app's usage figures has failed. */
+      isPlanLost: Shaped<boolean>
     }
   }
 }

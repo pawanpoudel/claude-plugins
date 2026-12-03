@@ -40,6 +40,8 @@ Every text color reads at 4.5:1 or better on its background. In Claude Code, `/t
 
 Nothing here calls the model. Context fill, the cache countdown and the 5-hour and weekly limits come from figures Claude Code already has from its own replies. Enterprise spend comes from the desktop app's own read-only usage lookup, asked at the start of a session, after a reply (at most every 3 minutes) and every 10 minutes. The cache countdown is an estimate, timed from the last request.
 
+After the app restarts, the signs start from what each session last showed, and the spend from the last figures any session read, until fresh ones arrive. If the app hasn't answered with figures a few minutes after a session starts, the usage sign reads `usage unavailable` and a dim line in that session's transcript says why. The mod keeps asking after each reply.
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
